@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-✨ I'm a developer from Hungary with a strong curiosity for how things work under the hood. Currently diving deep into C++ and Python, with the goal of building a career in software development, game programming, or cybersecurity.
+✨ I'm a developer from Hungary with a strong curiosity for how things work under the hood. Currently creating fun experiences and systems on Roblox, while preparing to dive deeper into C++ and more advanced game development in the future, with the goal of building a career in software development, game programming, or cybersecurity.
 
 💻 I have experience in web development, though it's not the field I want to pursue long-term. I'm much more passionate about building systems, games, or exploring the world of cybersecurity.
 
