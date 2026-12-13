@@ -1,19 +1,64 @@
-## Hi there 👋
+# Hi, I’m Noel
 
-✨ I'm a developer from Hungary with a strong curiosity for how things work under the hood. Currently creating fun experiences and systems on Roblox, while preparing to dive deeper into C++ and more advanced game development in the future, with the goal of building a career in software development, game programming, or cybersecurity.
+I’m a developer from Hungary. I build websites and desktop software for Linux. I also do marketing for M&N Insurance.
 
-💻 I have experience in web development, though it's not the field I want to pursue long-term. I'm much more passionate about building systems, games, or exploring the world of cybersecurity.
+## What I’m building now
 
-🌱 I’m on a journey to become a well-rounded developer, and plan to explore Rust, Bash scripting, and C in the near future.
+### Aevum OS
 
-<p><a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="42" height="42" /></a>
-<a target="_blank" href="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" style="display: inline-block;"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="42" height="42" /></a>
-<a target="_blank" href="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" style="display: inline-block;"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="42" height="42" /></a></p>
+I’m building a Linux distribution for people switching from Windows. The idea is to make everyday things, like opening apps and changing settings, easy to do from the desktop.
 
-<p><img align="center" src="https://github-readme-stats.vercel.app/api?username=noel560&show_icons=true&locale=en" alt="noel560" /></p>
-<p><img src="https://github-readme-stats.vercel.app/api/top-langs?username=noel560&show_icons=true&locale=en&layout=compact" alt="noel560" /></p>
-<p><a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=noel560" alt="noel560" /></a></p>
+Aevum is based on Arch Linux. It uses KWin on Wayland and its own desktop shell built with Quickshell and QML. The prototype is running in a virtual machine with a dock, app launcher, search, notifications, and a control center. I’ve also started building the settings app.
+
+## Other projects
+
+### [KWin Saturation](https://github.com/noel560/kwin-saturation)
+
+My screen looked washed out on Linux, and I missed the saturation slider I used on Windows. I wrote a KWin effect that applies a saturation shader across the KDE Plasma desktop on Wayland. A small Rust CLI lets me change the setting live.
+
+### [Érettségi Felkészítő](https://www.erettsegitanulas.hu/)
+
+I built a study site for students preparing for Hungary’s school-leaving exams. The literature and history notes are organized by grade, and you can search for a particular topic straight from the homepage. I’m still working on the site and expanding the library to cover mathematics and Hungarian grammar.
+
+### [M&N Insurance](https://www.mnbiztositas.hu/)
+
+I built the website and handle the company’s marketing. I make the ads and run the campaigns that bring in new inquiries. On the site, visitors can explore insurance services, find an online quote calculator, or request a callback.
+
+## Tools I use
+
+<table>
+  <thead>
+    <tr>
+      <th align="left">Linux and desktop</th>
+      <th align="left">Web development</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/archlinux/archlinux-original.svg" alt="" width="34" height="34" />
+        &nbsp;
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/qt/qt-original.svg" alt="" width="34" height="34" />
+        &nbsp;
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/cplusplus/cplusplus-original.svg" alt="" width="34" height="34" />
+        &nbsp;
+        <picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/rust/f0f6fc" /><img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/rust/rust-original.svg" alt="" width="34" height="34" /></picture>
+        <br />
+        Arch Linux, Qt/QML, C++, Rust
+      </td>
+      <td>
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/react/react-original.svg" alt="" width="34" height="34" />
+        &nbsp;
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/typescript/typescript-original.svg" alt="" width="34" height="34" />
+        &nbsp;
+        <img src="https://raw.githubusercontent.com/devicons/devicon/v2.18.0/icons/tailwindcss/tailwindcss-original.svg" alt="" width="34" height="34" />
+        <br />
+        React, TypeScript, Tailwind CSS
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+## Contact
+
+[hello@noeldev.com](mailto:hello@noeldev.com)
